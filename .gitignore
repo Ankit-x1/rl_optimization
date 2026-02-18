@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist/
+.build/
+build/
+
+# Env
+.venv/
+
+# Logs
+*.log
+
+# Torch
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db

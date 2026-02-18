@@ -1,0 +1,15 @@
+name: edge
+optimizer:
+  lr: 0.05
+  betas: [0.9, 0.999]
+  clip: 0.5
+  noise_std: 0.0
+meta:
+  type: lstm
+  hidden_dim: 16
+  context_dim: 4
+training:
+  unroll: 10
+  meta_steps: 100
+mixed_precision: false
+state_8bit: true

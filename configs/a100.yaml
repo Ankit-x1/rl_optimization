@@ -1,0 +1,15 @@
+name: a100
+optimizer:
+  lr: 0.2
+  betas: [0.9, 0.999]
+  clip: 1.0
+  noise_std: 0.01
+meta:
+  type: lstm
+  hidden_dim: 64
+  context_dim: 16
+training:
+  unroll: 50
+  meta_steps: 1000
+mixed_precision: true
+state_8bit: true

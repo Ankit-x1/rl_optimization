@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuralopt-alpha"
+version = "0.1.0"
+description = "NeuralOpt-Alpha: a learned optimizer meta-learning framework"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "NeuralOpt-Alpha Contributors"}
+]
+keywords = ["meta-learning", "learned-optimizer", "deep-learning", "optimization"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Development Status :: 3 - Alpha",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+  "torch>=2.2",
+  "numpy>=1.24",
+  "pyyaml>=6.0",
+  "tqdm>=4.66",
+  "einops>=0.7"
+]
+
+[project.optional-dependencies]
+wandb = ["wandb>=0.16"]
+8bit = ["bitsandbytes>=0.43"]
+deepspeed = ["deepspeed>=0.13"]
+onnx = ["onnx>=1.15", "onnxruntime>=1.17"]
+tensorrt = []
+
+[project.urls]
+Homepage = "https://github.com/your-org/neuralopt-alpha"
+Issues = "https://github.com/your-org/neuralopt-alpha/issues"
+
+[tool.setuptools.packages.find]
+include = ["neural_opt*"]

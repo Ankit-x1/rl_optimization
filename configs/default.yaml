@@ -1,0 +1,13 @@
+name: default
+optimizer:
+  lr: 0.1
+  betas: [0.9, 0.999]
+  clip: 1.0
+  noise_std: 0.0
+meta:
+  type: lstm
+  hidden_dim: 32
+  context_dim: 8
+training:
+  unroll: 20
+  meta_steps: 200
