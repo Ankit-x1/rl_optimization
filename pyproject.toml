@@ -28,6 +28,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+dev = ["pytest>=7.4"]
 wandb = ["wandb>=0.16"]
 8bit = ["bitsandbytes>=0.43"]
 deepspeed = ["deepspeed>=0.13"]
