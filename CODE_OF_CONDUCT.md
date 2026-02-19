@@ -10,6 +10,6 @@ Examples of behavior that contributes to a positive environment include:
 - Focusing on what is best for the community
 
 ## Enforcement
-Report concerns to the maintainers via GitHub issues or contact channels listed in the repository.
+Report concerns via GitHub issues or the process described in `SECURITY.md`.
 
 This Code of Conduct is adapted from the Contributor Covenant, version 2.1.
