@@ -47,6 +47,20 @@ pip install -e .[dev]
 pytest -q
 ```
 
+## Testing
+
+```bash
+# Unit tests
+pytest -q
+
+# Example scripts
+python examples/synthetic_2d.py
+python examples/mnist.py
+
+# Synthetic benchmark
+python scripts/bench.py
+```
+
 ## Example: use the learned optimizer
 
 ```python
@@ -103,6 +117,11 @@ for _ in range(10):
 ## License
 
 MIT. See `LICENSE`.
+
+## Support and Security
+
+- Use GitHub Issues for bugs and feature requests.
+- See `SECURITY.md` for reporting security issues.
 
 ## Disclaimer
 
