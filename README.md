@@ -16,6 +16,12 @@ NeuralOpt-Alpha is an open-source meta-learning framework for **learned optimize
 - BPTT meta-training with stability guards (update clipping).
 - Drop-in PyTorch optimizer interface.
 
+## Requirements
+
+- Python 3.10+
+- PyTorch 2.2+ (CPU or CUDA)
+- `torchvision` for the MNIST example
+
 ## Quickstart
 
 ```bash
@@ -32,6 +38,13 @@ Optional W&B logging:
 ```bash
 pip install -e .[wandb]
 python scripts/train_meta.py --task synthetic --steps 200 --wandb
+```
+
+## Development
+
+```bash
+pip install -e .[dev]
+pytest -q
 ```
 
 ## Example: use the learned optimizer
