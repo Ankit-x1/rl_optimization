@@ -7,7 +7,7 @@ Thanks for helping improve NeuralOpt-Alpha.
 ```bash
 python -m venv .venv
 . .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -e .
+pip install -e .[dev]
 ```
 
 ## Tests
